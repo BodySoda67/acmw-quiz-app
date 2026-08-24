@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACM-W & AI Tech Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Start Screen -->
+    <div id="start-screen" class="card">
+      <h1>ACM-W & AI Interactive Quiz</h1>
+      <p>Test your knowledge on ACM-W history and fundamental AI concepts!</p>
+      <input type="text" id="username" placeholder="Enter your name to start" />
+      <button id="start-btn" class="btn">Start Quiz</button>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quiz-screen" class="card hide">
+      <div class="header-info">
+        <span id="question-count">Question 1/10</span>
+      </div>
+      <h2 id="question-text">Question goes here...</h2>
+      <div id="options-container" class="options-grid"></div>
+      <button id="next-btn" class="btn hide">Next Question</button>
+    </div>
+
+    <!-- Result Screen -->
+    <div id="result-screen" class="card hide">
+      <h2>Quiz Completed!</h2>
+      <p id="final-score">Your Score: 0/10</p>
+      
+      <h3>Leaderboard (Stored Data)</h3>
+      <ul id="leaderboard-list"></ul>
+      
+      <button id="restart-btn" class="btn">Try Again</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
